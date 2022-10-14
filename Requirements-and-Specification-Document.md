@@ -1,8 +1,12 @@
 # Service Name : "BridgeUs"
 Team: 
+
 Youngin Kim
+
 Sungwon Shim
+
 Taemin Lee
+
 Taeyoung Yeon
 
 # Requirements and Specification Document
