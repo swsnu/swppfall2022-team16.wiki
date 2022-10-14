@@ -131,7 +131,7 @@ Buyer who loves K-fashion
 
 # User Interface Requirements
 Home Page
-
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(1).png)
 Log-in Button 
 When clicked, it will redirect to the page where we enter the email and password.
 Users with no account will have an option to sign up.
@@ -145,9 +145,8 @@ Home
 Redirects to the home page (as above)
  
 Product Page
-
-
- 
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(2).png)
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(3).png)
 Buy it now button will automatically purchase the product right away
 Add to cart button will add the product to the user’s cart
 Recommendations depending on the product(similarity,color,etc) will automatically show up on the lower part of the page
