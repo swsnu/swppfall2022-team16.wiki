@@ -130,27 +130,27 @@ Buyer who loves K-fashion
 5. After buying the item and receiving it, he absolutely loves the item, and shares it to others to show off his new look.
 
 # User Interface Requirements
-Home Page
+### Home Page
 ![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(1).png)
-Log-in Button 
-When clicked, it will redirect to the page where we enter the email and password.
-Users with no account will have an option to sign up.
-After logging in, page will redirect to the home page, with updated user info at the navbar
-Search
-The search button allows users to search by keywords or by uploading a picture. The upload option will pop up when the user clicks the search bar
-The page will refresh with the results when the user searches either with keyword or picture
-Explore 
-Goes to feed where we recommend products for the user, using previous purchase and search history of the user.
-Home
-Redirects to the home page (as above)
+* Log-in Button 
+  * When clicked, it will redirect to the page where we enter the email and password.
+  * Users with no account will have an option to sign up.
+  * After logging in, page will redirect to the home page, with updated user info at the navbar
+* Search
+  * The search button allows users to search by keywords or by uploading a picture. The upload option will pop up when the user clicks the search bar
+  * The page will refresh with the results when the user searches either with keyword or picture
+* Explore 
+  * Goes to feed where we recommend products for the user, using previous purchase and search history of the user.
+* Home
+  * Redirects to the home page (as above)
  
-Product Page
+### Product Page
 ![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(2).png)
 ![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(3).png)
-Buy it now button will automatically purchase the product right away
-Add to cart button will add the product to the user’s cart
-Recommendations depending on the product(similarity,color,etc) will automatically show up on the lower part of the page
-User can press the button below the product picture to change the picture of the product
-There will be an option in the product detail section where we will recommend the size that would be most suitable for the user using machine learning.
-Scrolling down, the customer can see how reviews done by others
+* Buy it now button will automatically purchase the product right away
+* Add to cart button will add the product to the user’s cart
+* Recommendations depending on the product(similarity,color,etc) will automatically show up on the lower part of the page
+* User can press the button below the product picture to change the picture of the product
+* There will be an option in the product detail section where we will recommend the size that would be most suitable for the user using machine learning.
+* Scrolling down, the customer can see how reviews done by others
 
