@@ -3,7 +3,7 @@
 
 We will use react-redux as frontend, django-sqlite3 as backend.
 # Model
-(https://raw.githubusercontent.com/taeminers/demo-repo/main/Shopping%20Website%20(Community)%20(1).png?token=GHSAT0AAAAAABYJD3RSI5ELSXBKRBIYNNYKY22U7YA)
+![](https://raw.githubusercontent.com/taeminers/demo-repo/main/Shopping%20Website%20(Community)%20(1).png?token=GHSAT0AAAAAABYJD3RSI5ELSXBKRBIYNNYKY22U7YA)
 
 # Frontend
 ## Frontend Pages Relation
