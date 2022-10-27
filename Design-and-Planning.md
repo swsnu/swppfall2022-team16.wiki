@@ -18,6 +18,29 @@ A brief explanation about our E-R model:
 ![](https://github.com/taeminers/demo-repo/blob/main/Shopping%20Website%20(Community)%20(2).png)
 Here is the relation schema diagram based on our E-R diagram. Rectangle represents a data table, with the schemas listed inside the rectangle. Primary keys are underlined, while foreign keys are represented through arrows outside the box. The schemas may be modified as we progress through the project.
 
+#View (User Interface)
+### Login Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Login%20Page%20(1).png)
+### Signup Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Sign%20up%20Page%20(1).png)
+### Main Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Main%20Page%20(1).png)
+### Search Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Search%20Page%20(1).png)
+### Product Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Product%20Page%20(2).png)
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Product%20Page%20(3).png)
+### Payment Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Payment%20Page.png)
+### My Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/My%20Page%20(2).png)
+### Review Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Review.png)
+### Community Page
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Community%20Post.png)
+### Community Post
+![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Community.png)
+
 # Frontend
 ## Frontend Pages Relation
 ![Frontend pages relation](https://user-images.githubusercontent.com/27292323/198292185-ec56b886-eef5-4303-9675-2ed8c5b96688.png)
