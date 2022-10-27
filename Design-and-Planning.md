@@ -4,6 +4,13 @@
 We will use react-redux as frontend, django-sqlite3 as backend.
 # Model
 ![](https://raw.githubusercontent.com/taeminers/demo-repo/main/Shopping%20Website%20(Community)%20(1).png?token=GHSAT0AAAAAABYJD3RSI5ELSXBKRBIYNNYKY22U7YA)
+A simple Entity Relation Diagram for our database. Rectangles stand for entity sets, diamond represents the relation between entity sets, and numbers represent the cardinality constraints. The attributes for each entity is listed inside the entity set, with the Primary Key underlined. Weak entity set is represented with double lined diamond
+
+A brief explanation about E-R model:
+1. Comment and User have a many to one relationship as a user can write multiple comment, and each comment can be written by only one user.
+2. User, ShopItem, and Article form a ternary relationship, where User and ShopItem have a many to many relationship. For a given instance of User and ShopItem, there can only be one Article(review) instance, shown with (0..1) cardinality.
+3. ShopItem and ShopItemDetail form a one to one relationship since there can only be one detail page for a specific ShopItem. ShopItemDetail is a weak entity set as there may be same ShopItemDetail values for different ShopItem.
+4. User is shown here through specialization to divide up seller and signedup user. In our case however, we will not be storing Seller information into our database, as we will not implement seller and only emulate it with garbage data.
 
 # Frontend
 ## Frontend Pages Relation
