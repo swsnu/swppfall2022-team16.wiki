@@ -8,3 +8,19 @@ We will use react-redux as frontend, django-sqlite3 as backend.
 
 All models are using auto-increment id as primary key, and foreign keys are decribed as well.
 
+## Backend API
+
+| Model      | API                    | GET | POST | PUT | DELETE |
+| ---------- |------------------------|-----|------|-----|--------|
+| User | `/api/signup/`              | X | Create new user | X | X |
+| User | `/api/signin/`              | X | Log in | X | X |
+| User | `/api/signout/`             | Log out | X | X | X |
+| UserShop | `/api/usershop/:user_id/`             | Get user's shop | Create new user shop model | X | X |
+| ShopItem | `/api/shopitem/`             | Get shopitem list | Create new shopitem | X | X |
+| ShopItem | `/api/shopitem/:item_id/`         | Get specified shopitem | X | Edit specified shopitem | Delete specified shopitem |
+| ShopItem | `/api/shopitem/:item_id/shopitemdetail/` | Get details of specified shopitem | Create shopitemdetail on specified shopitem | X | X |
+| Post | `/api/post/`             | Get post list | Create new post | X | X |
+| Post | `/api/post/:post_id/`         | Get specified post | X | Edit specified post | Delete specified post |
+| Post | `/api/post/:post_id/comment/` | Get comments of specified post | Create comment on specified post | X | X |
+| Comment | `/api/comment/:comment_id/`         | Get specified comment | X | Edit specified comment | Delete specified comment |
+
