@@ -8,7 +8,7 @@ We will use react-redux as frontend, django-sqlite3 as backend.
 
 A simple Entity Relation Diagram for our database. Rectangles stand for entity sets, diamond represents the relation between entity sets, and numbers represent the cardinality constraints. The attributes for each entity is listed inside the entity set, with the Primary Key underlined. Weak entity set is represented with double lined diamond
 
-A brief explanation about E-R model:
+A brief explanation about our E-R model:
 1. Comment and User have a many to one relationship as a user can write multiple comment, and each comment can be written by only one user.
 2. User, ShopItem, and Article form a ternary relationship, where User and ShopItem have a many to many relationship. For a given instance of User and ShopItem, there can only be one Article(review) instance, shown with (0..1) cardinality.
 3. ShopItem and ShopItemDetail form a one to one relationship since there can only be one detail page for a specific ShopItem. ShopItemDetail is a weak entity set as there may be same ShopItemDetail values for different ShopItem.
