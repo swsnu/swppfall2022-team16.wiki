@@ -15,7 +15,8 @@ A brief explanation about our E-R model:
 4. User is shown here through specialization to divide up seller and signedup user. In our case however, we will not be storing Seller information into our database, as we will not implement seller and only emulate it with garbage data.
 
 ## Relational Schema (Logical Design)
-<img src="https://user-images.githubusercontent.com/50289876/198305178-e500537d-4015-4880-95b2-3a0a877509be.jpg" width="600" height="800">
+![](https://github.com/taeminers/demo-repo/blob/main/Shopping%20Website%20(Community)%20(2).png)
+Here is the relation schema diagram based on our E-R diagram. Rectangle represents a data table, with the schemas listed inside the rectangle. Primary keys are underlined, while foreign keys are represented through arrows outside the box. The schemas may be modified as we progress through the project.
 
 # Frontend
 ## Frontend Pages Relation
