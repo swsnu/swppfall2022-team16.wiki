@@ -17,7 +17,7 @@ We will use react-redux as frontend, django-sqlite3 as backend.
 
 # Backend
 ## Model ER-Diagram
-<img src="https://user-images.githubusercontent.com/50289876/198304892-f8f1ad82-4ce1-465c-ac34-06417538eb7f.jpg" width="600" height="800">
+<img src="https://user-images.githubusercontent.com/50289876/198305178-e500537d-4015-4880-95b2-3a0a877509be.jpg" width="600" height="800">
 
 All models are using auto-increment id as primary key, and foreign keys are decribed as well.
 
