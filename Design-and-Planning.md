@@ -2,6 +2,8 @@
 <img src="https://user-images.githubusercontent.com/50289876/198227319-2fb8f4b3-acc1-4000-b197-6ead14e60b1c.jpg" width="600" height="800">
 
 We will use react-redux as frontend, django-sqlite3 as backend.
+# Model
+(https://raw.githubusercontent.com/taeminers/demo-repo/main/Shopping%20Website%20(Community)%20(1).png?token=GHSAT0AAAAAABYJD3RSI5ELSXBKRBIYNNYKY22U7YA)
 
 # Frontend
 ## Frontend Pages Relation
