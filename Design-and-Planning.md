@@ -3,6 +3,18 @@
 
 We will use react-redux as frontend, django-sqlite3 as backend.
 
+# Frontend
+## Frontend Pages Relation
+![Frontend pages relation](https://user-images.githubusercontent.com/27292323/198292185-ec56b886-eef5-4303-9675-2ed8c5b96688.png)
+
+
+## Frontend Pages Design
+![Frontend Pages](https://user-images.githubusercontent.com/27292323/198292199-05f50457-d096-4622-983a-79cabe64b023.png)
+
+
+## Frontend Components Design
+![Frontend components](https://user-images.githubusercontent.com/27292323/198292082-1a5282e7-d8fa-4b25-88f9-0b48fb13fce2.png)
+
 # Backend
 ## Model ER-Diagram
 <img src="https://user-images.githubusercontent.com/50289876/198225488-74d93997-15bc-453e-b11b-9f5c779ebec8.jpg" width="600" height="800">
