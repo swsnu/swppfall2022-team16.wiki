@@ -4,8 +4,8 @@
 We will use react-redux as frontend, django-sqlite3 as backend.
 
 # Model
-![](https://github.com/taeminers/demo-repo/blob/main/Shopping%20Website%20(Community)%20(1).png)
 ## E-R Model (Conceptual Design)
+![](https://github.com/taeminers/demo-repo/blob/main/Shopping%20Website%20(Community)%20(1).png)
 A simple Entity Relation Diagram for our database. Rectangles stand for entity sets, diamond represents the relation between entity sets, and numbers represent the cardinality constraints. The attributes for each entity is listed inside the entity set, with the Primary Key underlined. Weak entity set is represented with double lined diamond
 
 A brief explanation about our E-R model:
