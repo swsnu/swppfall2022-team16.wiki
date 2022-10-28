@@ -55,6 +55,35 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 4. Search page ('/search/:id')
 - Shows results of the search
 - Recommended items through ML listed below the search results.
+- User can filter the search result to their specific needs
+5. Product page ('/product/:id')
+- Show item details including average rating from previous buyers who have left a review of the product
+- User can select color, quantity, and size according to their need
+- Automatically recommends size to the user, using previous purchase history of other users(with height/weight information)
+- Adds to users favorite list when clicking the 'heart' icon (add to favorites)
+- Clicking 'Buy Now' will redirect to the payment page
+- Clicking 'Add to cart' will add the item to the shopping cart, and user can browse for other items
+- Scrolling down the page, the user will see reviews done by other people who have already purchased the product. Explore more button will show all of the reviews.
+6. Payment page ('/payment')
+- User fills in data for shipping, and apply their credits to purchase the product
+- Redirects to my page will successful order when pressing 'Buy with my credits'
+- Alert the user if the user does not have enough credits when pressing 'Buy with my credits'
+7. My page ('/user/:id')
+- List all the purchases and community comments of the user.
+- When user clicks the listings in the purchases, it will redirect to the item page. 
+- When user clicks 'write a review', it will redirect to 'Review' page
+- When user clicks a comment in the 'Community', it will redirect to the corresponding community post
+8. Community ('/community')
+- Shows list of popular products with the corresponding review with most likes, and all the comments on the review.
+- Explore more button will show all the reviews of the popular product
+9. Community Post ('/community/:id')
+- Show all the comments and other details of the review post
+- Redirects to the item page when pressing 'Purchase the look'
+- New comment will be added when user types input and presses the 'comment' button
+10. Review ('/user/:id/review/:id')
+- User fills out information such as title and description. Give a rating out of five
+- 'Upload' button for the photo is used for user to upload their own photo wearing the clothes they bought
+- 'Post your review' will redirect the user to the 'Community Post' with their review post now published.
 
 # Frontend
 ## Frontend Pages Relation
