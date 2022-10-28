@@ -89,15 +89,95 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 # Frontend
 ## Frontend Pages Relation
-![Frontend pages relation](https://user-images.githubusercontent.com/27292323/198292185-ec56b886-eef5-4303-9675-2ed8c5b96688.png)
-
+![Frontend pages relation](https://user-images.githubusercontent.com/27292323/198545613-5eab6be6-6dec-42dc-9c7b-58012887abd4.png)
 
 ## Frontend Pages Design
-![Frontend Pages](https://user-images.githubusercontent.com/27292323/198292199-05f50457-d096-4622-983a-79cabe64b023.png)
+![Frontend Pages](https://user-images.githubusercontent.com/27292323/198545643-b0f8ca62-c383-49c0-809f-d9efc2b3c2b4.png)
 
+### MainPage
+
+### SearchPage
+* moreResultHandler(): Load more search results from server.
+
+### LoginPage
+* navigateToSignup(): Navigate to SignupPage.
+
+### SignupPage
+* navigateToLogin(): Navigate to LoginPage.
+
+### MyPage
+* editProfileHandler(): Popup the prompt to edit the profile, and when the user edits it and confirm, send to the server.
+
+### CommunityPage
+* navigateToPost(post_id: int): Navigate to PostPage with `post_id`.
+* morePostHandler(): Load more posts from server.
+
+### PostPage
+* addCommentHandler(): Submit the comment to the server. If it succeeds, clear the comment input.
+* navigateToItem(item_id: int): Navigate to ItemPage with `item_id`.
+
+### ItemPage
+* returnHandler(): Navigate to the previous page.
+* moreReviewHandler(): Load more reviews from server.
+
+### OrderPage
+* buyHandler(): Check the user’s credits from the server, and request the order to the server. If it succeeds, redirect to MyPage.
+
+### ReviewPage
 
 ## Frontend Components Design
-![Frontend components](https://user-images.githubusercontent.com/27292323/198292082-1a5282e7-d8fa-4b25-88f9-0b48fb13fce2.png)
+![Frontend components](https://user-images.githubusercontent.com/27292323/198545735-af709fb3-9ea1-49a0-8fe7-d94a4528ea4f.png)
+
+### ShopItem
+* navigateToItem(item_id: int): Navigate to ItemPage with `item_id`
+
+### Filter
+* openHandler(): Show all possible options when click the filter pill
+* selectHandler(option: string): Toggle filter with `option` when it is clicked
+
+### Banner
+* navigateToItem(item_id: int): Navigate to ItemPage with `item_id`
+* paginationHandler(index: int): Switch the page when the pagination is clicked
+
+### Review
+
+### LoginForm
+* submitHandler(): Check the input and request login to the server. When the login succeeds, redirect to previous visited page, or MainPage if there’s no previous visited page.
+
+### SignupForm
+* submitHandler(): Check the input and request signup to the server. When the signup succeeds, redirect to LoginForm.
+
+### OrderForm
+* cartHandler(): Add current item to the user’s cart.
+* navigateToOrder(): Navigate to OrderPage.
+
+### ShippingForm
+
+### PaymentForm
+
+### Post
+
+### PostComments
+
+### TopBar
+* navigateToMain: Navigate to MainPage.
+* navigateToCommunity: Navigate to CommunityPage.
+* navigateToSearch: Navigate to SearchPage.
+* navigateToLogin: Navigate to LoginPage.
+* navigateToMy: Navigate to MyPage.
+
+### SideBar
+* navigateToMain: Navigate to MainPage.
+
+### Purchased
+* navigateToReview(item_id: int): Navigate to ReviewPage with `item_id`.
+
+### CommunityAlert
+* navigateToPost(post_id: int): Navigate to PostPage with `post_id`.
+
+### ReviewForm
+* uploadPhoto(): Select file and upload it to the server.
+* submitPost(): Check the form and submit to the server. If it succeeds, redirect to corresponding PostPage.
 
 # Backend
 ## Backend API
