@@ -75,3 +75,5 @@ All models are using auto-increment id as primary key, and foreign keys are decr
 | Post | `/api/post/:post_id/comment/` | Get comments of specified post | Create comment on specified post | X | X |
 | Comment | `/api/comment/:comment_id/`         | Get specified comment | X | Edit specified comment | Delete specified comment |
 
+# Testing
+
