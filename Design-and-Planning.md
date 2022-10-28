@@ -116,28 +116,32 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 # Implementation Plan
 
+The plan for our project implementation is based on user story. As the user should sign up and sign in at the service at first, they will be the first modules to be implemented. Then, User can approach the main page and search as he/she wants. After looking at the items, user should be able to purchase the items and check the current status or leave a review at the community for other users.
+
+
+
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Challenge |
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
 | Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 |  |
 | Main |  Go to Sign in page | 1 | 30 | 3 | 심성원 |  |
 | Main |  go to search page | 5 | 300 | 3 | 김영인, 연태영 | image search function should be implemented(Machine Learning feature)|
-| Main |  go to the item page | 1 | 30 | 3 | 이태민 |  |
-| Main |  show recommended items | 5 | 240 | 3 | 김영인 | sort the items and show the highest ranks |
+| Main |  go to the item page | 1 | 30 | 4 | 이태민 |  |
+| Main |  show recommended items | 5 | 240 | 4 | 김영인 | sort the items and show the highest ranks |
 | Sign-up |  Sign up and go to Main page | 2 | 60 | 3 | 이태민 |  |
 | Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 |  |
 | Search |  show all search results | 4 | 60 | 3 | 연태영 |  |
-| Search |  go to Item page | 1 | 30 | 3 | 심성원 |  |
-| Community |  go to Post page | 1 | 30 | 3 | 심성원 |  |
-| Community |  show all the reviews enrolled | 4 | 80 | 3 | 연태영 | sort by likes and number of comments |
-| My |  show all post and purchase notices | 5 | 120 | 3 | 김영인 | show the current status of the item|
-| My |  go to write-review page | 1 | 30 | 3 | 이태민 |  |
-| write-review | write review and post it to community | 3 | 80 | 3 | 김영인 | get rate, image, comments for input |
-| Post |  Specific review you clicked | 4 | 90 | 3 | 김영인 | it should show all comments/likes/rates |
-| Post |  go to the Item page | 1 | 30 | 3 | 심성원 |  |
-| Item |  Specific Item you clicked | 3 | 80 | 3 | 김영인 |  |
-| Item |  go to Order page | 1 | 30 | 3 | 이태민 |  |
-| Order |  confirm purchase and go to My page | 5 | 200 | 3 | 김영인, 연태영 | it should recommend size based on user information(Machine Learning Feature) |
-| Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 |  |
+| Search |  go to Item page | 1 | 30 | 4 | 심성원 |  |
+| Community |  go to Post page | 1 | 30 | 4 | 심성원 |  |
+| Community |  show all the reviews enrolled | 4 | 80 | 4 | 연태영 | sort by likes and number of comments |
+| My |  show all post and purchase notices | 5 | 120 | 4 | 김영인 | show the current status of the item|
+| My |  go to write-review page | 1 | 30 | 4 | 이태민 |  |
+| write-review | write review and post it to community | 3 | 80 | 4 | 김영인 | get rate, image, comments for input |
+| Post |  Specific review you clicked | 4 | 90 | 4 | 김영인 | it should show all comments/likes/rates |
+| Post |  go to the Item page | 1 | 30 | 4 | 심성원 |  |
+| Item |  Specific Item you clicked | 3 | 80 | 4 | 김영인 |  |
+| Item |  go to Order page | 1 | 30 | 4 | 이태민 |  |
+| Order |  confirm purchase and go to My page | 5 | 200 | 4 | 김영인, 연태영 | it should recommend size based on user information(Machine Learning Feature) |
+| Order |  deny purchase and stay | 3 | 120 | 4 | 김영인, 연태영 |  |
 
 # Testing Plan
 ## Unit Testing
