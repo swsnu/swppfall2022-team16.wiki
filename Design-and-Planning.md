@@ -123,14 +123,23 @@ All models are using auto-increment id as primary key, and foreign keys are decr
 
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Challenge |
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
-| Main |  asdff | X | Create new user | X | X | d |
-| Main | `/api/signin/`              | X | Log in | X | X |
-| Main | `/api/signout/`             | Log out | X | X | X |
-| UserShop | `/api/usershop/:user_id/`             | Get user's shop | Create new user shop model | X | X |
-| ShopItem | `/api/shopitem/`             | Get shopitem list | Create new shopitem | X | X |
-| ShopItem | `/api/shopitem/:item_id/`         | Get specified shopitem | X | Edit specified shopitem | Delete specified shopitem |
-| ShopItem | `/api/shopitem/:item_id/shopitemdetail/` | Get details of specified shopitem | Create shopitemdetail on specified shopitem | X | X |
-| Post | `/api/post/`             | Get post list | Create new post | X | X |
-| Post | `/api/post/:post_id/`         | Get specified post | X | Edit specified post | Delete specified post |
-| Post | `/api/post/:post_id/comment/` | Get comments of specified post | Create comment on specified post | X | X |
-| Comment | `/api/comment/:comment_id/`         | Get specified comment | X | Edit specified comment | Delete specified comment |
+| Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 |  |
+| Main |  Go to Sign in page | 1 | 30 | 3 | 심성원 |  |
+| Main |  go to search page | 1 | 30 | 3 | 김영인, 연태영 | image search function should be implemented(Machine Learning feature)|
+| Main |  go to the item page | 1 | 30 | 3 | 이태민 |  |
+| Main |  show recommended items | 1 | 30 | 3 | 김영인 | sort the items and show the highest ranks |
+| Sign-up |  Sign up and go to Main page | 1 | 30 | 3 | 이태민 |  |
+| Sign-in |  Sign in and go to Main page | 1 | 30 | 3 | 이태민 |  |
+| Search |  show all search results | 1 | 30 | 3 | 연태영 |  |
+| Search |  go to Item page | 1 | 30 | 3 | 심성원 |  |
+| Community |  go to Post page | 1 | 30 | 3 | 심성원 |  |
+| Community |  show all the reviews enrolled | 1 | 30 | 3 | 연태영 | sort by likes and number of comments |
+| My |  show all post and purchase notices | 1 | 30 | 3 | 김영인 | show the current status of the item|
+| My |  go to write-review page | 1 | 30 | 3 | 이태민 |  |
+| write-review | write review and post it to community | 1 | 30 | 3 | 김영인 | get rate, image, comments for input |
+| Post |  Specific review you clicked | 1 | 30 | 3 | 심성원 | it should show all comments/likes/rates |
+| Post |  go to the Item page | 1 | 30 | 3 | 심성원 |  |
+| Item |  Specific Item you clicked | 1 | 30 | 3 | 심성원 |  |
+| Item |  go to Order page | 1 | 30 | 3 | 심성원 |  |
+| Order |  confirm purchase and go to My page | 1 | 30 | 3 | 심성원 | it should recommend size based on user information(Machine Learning Feature) |
+| Order |  deny purchase and stay | 1 | 30 | 3 | 심성원 |  |
