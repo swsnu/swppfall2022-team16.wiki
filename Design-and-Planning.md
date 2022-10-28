@@ -98,11 +98,6 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 ![Frontend components](https://user-images.githubusercontent.com/27292323/198292082-1a5282e7-d8fa-4b25-88f9-0b48fb13fce2.png)
 
 # Backend
-## Model ER-Diagram
-<img src="https://user-images.githubusercontent.com/50289876/198305178-e500537d-4015-4880-95b2-3a0a877509be.jpg" width="600" height="800">
-
-All models are using auto-increment id as primary key, and foreign keys are decribed as well.
-
 ## Backend API
 
 | Model      | API                    | GET | POST | PUT | DELETE |
