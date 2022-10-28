@@ -78,8 +78,8 @@ All models are using auto-increment id as primary key, and foreign keys are decr
 # Implementation Plan
 
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Challenge |
-| ---------- |------------------------|-----|------|-----|--------|
-_| Main |  asdff | X | Create new user | X | X |
+| ----------|----------------------------|-------------------|------------|---------|---------|-----------|
+| Main |  asdff | X | Create new user | X | X | d |
 | Main | `/api/signin/`              | X | Log in | X | X |
 | Main | `/api/signout/`             | Log out | X | X | X |
 | UserShop | `/api/usershop/:user_id/`             | Get user's shop | Create new user shop model | X | X |
