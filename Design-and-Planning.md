@@ -10,7 +10,7 @@ A simple Entity Relation Diagram for our database. Rectangles stand for entity s
 
 A brief explanation about our E-R model:
 1. Comment and User have a many to one relationship as a user can write multiple comment, and each comment can be written by only one user.
-2. User, ShopItem, and Article form a ternary relationship, where User and ShopItem have a many to many relationship. For a given instance of User and ShopItem, there can only be one Article(review) instance, shown with (0..1) cardinality.
+2. User, ShopItem, and Article(Review) form a ternary relationship, where User and ShopItem have a many to many relationship. For a given instance of User and ShopItem, there can only be one Article(Review) instance, shown with (0..1) cardinality.
 3. ShopItem and ShopItemDetail form a one to one relationship since there can only be one detail page for a specific ShopItem. ShopItemDetail is a weak entity set as there may be same ShopItemDetail values for different ShopItem.
 4. User is shown here through specialization to divide up seller and signedup user. In our case however, we will not be storing Seller information into our database, as we will not implement seller and only emulate it with garbage data.
 
@@ -109,9 +109,9 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 | ShopItem | `/api/shopitem/`             | Get shopitem list | Create new shopitem | X | X |
 | ShopItem | `/api/shopitem/:item_id/`         | Get specified shopitem | X | Edit specified shopitem | Delete specified shopitem |
 | ShopItem | `/api/shopitem/:item_id/shopitemdetail/` | Get details of specified shopitem | Create shopitemdetail on specified shopitem | X | X |
-| Post | `/api/post/`             | Get post list | Create new post | X | X |
-| Post | `/api/post/:post_id/`         | Get specified post | X | Edit specified post | Delete specified post |
-| Post | `/api/post/:post_id/comment/` | Get comments of specified post | Create comment on specified post | X | X |
+| Review | `/api/review/`             | Get review list | Create new review | X | X |
+| Review | `/api/review/:review_id/`         | Get specified review | X | Edit specified review | Delete specified review |
+| Review | `/api/review/:review_id/comment/` | Get comments of specified review | Create comment on specified review | X | X |
 | Comment | `/api/comment/:comment_id/`         | Get specified comment | X | Edit specified comment | Delete specified comment |
 
 # Implementation Plan
@@ -137,8 +137,8 @@ The plan for our project implementation is based on user story. As the user shou
 | My |  show all post and purchase notices | 5 | 120 | 4 | 김영인 | show the current status of the item|
 | My |  go to write-review page | 1 | 30 | 4 | 이태민 |  |
 | write-review | write review and post it to community | 3 | 80 | 4 | 김영인 | get rate, image, comments for input |
-| Post |  Specific review you clicked | 4 | 90 | 4 | 김영인 | it should show all comments/likes/rates |
-| Post |  go to the Item page | 1 | 30 | 4 | 심성원 |  |
+| Review |  Specific review you clicked | 4 | 90 | 4 | 김영인 | it should show all comments/likes/rates |
+| Review |  go to the Item page | 1 | 30 | 4 | 심성원 |  |
 | Item |  Specific Item you clicked | 3 | 80 | 4 | 김영인 |  |
 | Item |  go to Order page | 1 | 30 | 4 | 이태민 |  |
 | Order |  confirm purchase and go to My page | 5 | 200 | 4 | 김영인, 연태영 | it should recommend size based on user information(Machine Learning Feature) |
