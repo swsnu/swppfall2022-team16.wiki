@@ -16,31 +16,32 @@ A brief explanation about our E-R model:
 4. User is shown here through specialization to divide up seller and signedup user. In our case however, we will not be storing Seller information into our database, as we will not implement seller and only emulate it with garbage data.
 
 ## Relational Schema (Logical Design)
-![](https://github.com/taeminers/demo-repo/blob/main/Shopping%20Website%20(Community)%20(2).png)
+![Shopping Website (Community) (2)](https://user-images.githubusercontent.com/91404591/198541074-272d00af-cca0-4b1e-9c01-0e8c74629f07.png)
 Here is the relation schema diagram based on our E-R diagram. Rectangle represents a data table, with the schemas listed inside the rectangle. Primary keys are underlined, while foreign keys are represented through arrows outside the box. The schemas may be modified as we progress through the project.
 
 # View (User Interface)
 ### Login Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Login%20Page%20(1).png)
+![Login Page (1)](https://user-images.githubusercontent.com/91404591/198541136-311aded5-6168-40e0-9ac9-90b5df2d5221.png)
 ### Signup Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Sign%20up%20Page%20(1).png)
+![Sign up Page (1)](https://user-images.githubusercontent.com/91404591/198541183-27bb4267-f273-4b69-a6ee-185099e4e475.png)
 ### Main Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Main%20Page%20(1).png)
+![Main Page (1)](https://user-images.githubusercontent.com/91404591/198541267-734043c2-59ed-4305-8d7e-5088b346890a.png)
 ### Search Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Search%20Page%20(1).png)
+![Search Page (1)](https://user-images.githubusercontent.com/91404591/198541302-efa0727e-ae99-4e08-ba4e-43d6b2fc4b56.png)
 ### Product Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Product%20Page%20(2).png)
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Product%20Page%20(3).png)
+![Product Page (2)](https://user-images.githubusercontent.com/91404591/198541378-37876aac-e425-4a0c-9399-f1b0019b97b9.png)
+![Product Page (3)](https://user-images.githubusercontent.com/91404591/198541398-02cc1f35-c273-428f-9e7a-81f113b19a0e.png)
 ### Payment Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Payment%20Page.png)
+![Payment Page](https://user-images.githubusercontent.com/91404591/198541442-466e0e93-d793-4ec6-b8e7-b1e68313d169.png)
 ### My Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/My%20Page%20(2).png)
+![My Page (2)](https://user-images.githubusercontent.com/91404591/198541512-90042049-939f-4628-99ab-f116ebdd2704.png)
 ### Review Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Review.png)
+![Review](https://user-images.githubusercontent.com/91404591/198541555-e8cf294f-af5f-4705-af80-105ddd51ee4f.png)
 ### Community Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Community%20Post.png)
+![Community Post](https://user-images.githubusercontent.com/91404591/198541585-ffb2bbfb-02c7-48b3-97ff-f133bd2e39dc.png)
 ### Community Post
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Community.png)
+![Community](https://user-images.githubusercontent.com/91404591/198541611-5dce8aa0-79fa-42f0-85da-68c980f5b994.png)
+
 1. Log in page('/log_in')
 - Sign in with email and password
 - Alert and redirect to sign up page if the account credentials are not inside our database
