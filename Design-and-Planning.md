@@ -116,8 +116,6 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 # Implementation Plan
 
-# Implementation Plan
-
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Challenge |
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
 | Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 |  |
@@ -140,3 +138,18 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 | Item |  go to Order page | 1 | 30 | 3 | 이태민 |  |
 | Order |  confirm purchase and go to My page | 5 | 200 | 3 | 김영인, 연태영 | it should recommend size based on user information(Machine Learning Feature) |
 | Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 |  |
+
+# Testing Plan
+## Unit Testing
+Every components and modules will be tested. In each sprint, our team will implement the test modules by following frameworks. As given in the previous assignments, our team will accept the code coverage over 90% as success.
+- React: Jest & Enzyme
+- Django: Python Unit test
+
+## Functional Testing
+Every APIs will be tested. As we already experienced in previous assignments, our team make tests based on mocking the function and click based on following frameworks. This will be done whenever we implement our new function. 
+- React: Jest & Enzyme
+- Django: Python Unit test
+
+## Integration Testing
+As Continuous Integration (CI) service automatically builds and runs tests for you in a separate environment, our team will user Travis CI and SonarCloud for integration test.
+- Integration Testing: Travis CI and Sonar Cloud
