@@ -152,4 +152,4 @@ Every APIs will be tested. As we already experienced in previous assignments, ou
 
 ## Integration Testing
 As Continuous Integration (CI) service automatically builds and runs tests for you in a separate environment, our team will user Travis CI and SonarCloud for integration test.
-- Integration Testing: Travis CI and Sonar Cloud
+- Integration Testing: Travis CI & Sonar Cloud
