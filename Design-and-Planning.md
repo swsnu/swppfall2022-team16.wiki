@@ -40,6 +40,21 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 ![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Community%20Post.png)
 ### Community Post
 ![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Community.png)
+1. Log in page('/log_in')
+- Sign in with email and password
+- Alert and redirect to sign up page if the account credentials are not inside our database
+2. Sign up page('/sign_up')
+- User signs up
+- Inputs username, password, email, and height/weight as input
+3. Main page ('/home')
+- Banner at the top to show hot items or advertisements from the sellers. If the user clicks the banner, it will redirect to a page with the items related to the banner post
+- Trending list of items listed below the banner. User can filter the items to their needs
+- Search bar at the nav bar allows user to search for items, or search for kpop stars to shop their looks
+- Community link at the nav bar redirects to the community page
+- Logged in user shown with 'Welcome, `{username}`'. Redirects to my page when clicked
+4. Search page ('/search/:id')
+- Shows results of the search
+- Recommended items through ML listed below the search results.
 
 # Frontend
 ## Frontend Pages Relation
