@@ -17,15 +17,21 @@ A bridge between buyers and sellers; allowing everyone to only focus on doing wh
 Until sprint 2, we have organized and finalized service specifications and design in order to maximize the implementation process which would be done through the last 3 sprints. The outline of the last 3 sprints are as follows:
 * Sprint 3
 > Finish front end component and page implementations (Finish front end Logics)
+
 > Finish backend API implementations
 * Sprint 4
 > Focus on front end CSS through bootstrap and make it as similar as our UI design
+
 > Connect backend with database and frontend
+
 > Start developing Machine Learning features
 * Sprint 5
 > Testing front end finalize everything
+
 > Finish implementing Machine Learning features
+
 > Test back end API
+
 > Test integration of frontend and backend
 ## Front End (3 minute)
 For the Mid Presentation, we will first show the UI designs of the page in order to give the audience a clearer view of our service and enhance their understanding of our front end architecture
