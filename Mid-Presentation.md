@@ -9,7 +9,7 @@ Members :
 * Taeyoung Yeon
 ## Mission & Vision
 ### Problem
-
+It is hard for people living overseas to purchase clothes from Korea, and hard for individual/small sellers in Korea to sell clothes world wide
 ### Mission
 
 ### Vision
