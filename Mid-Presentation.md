@@ -1,5 +1,5 @@
 # Demo Plans
-## Us (1 minute)
+## Us (30 seconds)
 Team 16
 Service : BridgeUs
 Members : 
