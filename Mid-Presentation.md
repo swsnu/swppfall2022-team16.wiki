@@ -26,7 +26,7 @@ Until sprint 2, we have organized and finalized service specifications and desig
 
 > Start developing Machine Learning features
 * Sprint 5
-> Testing front end finalize everything
+> Testing front end, and finalize everything
 
 > Finish implementing Machine Learning features
 
