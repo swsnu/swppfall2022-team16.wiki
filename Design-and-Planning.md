@@ -187,7 +187,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 | User | `/api/signup/`              | X | Create new user | X | X |
 | User | `/api/signin/`              | X | Log in | X | X |
 | User | `/api/signout/`             | Log out | X | X | X |
-| UserShop | `/api/usershop/:user_id/`             | Get user's shop | Create new user shop model | X | X |
+| UserShop | `/api/usershop/:user_id/`             | Get user's shop | X | X | X |
 | ShopItem | `/api/shopitem/`             | Get shopitem list | Create new shopitem | X | X |
 | ShopItem | `/api/shopitem/:item_id/`         | Get specified shopitem | X | Edit specified shopitem | Delete specified shopitem |
 | ShopItem | `/api/shopitem/:item_id/shopitemdetail/` | Get details of specified shopitem | Create shopitemdetail on specified shopitem | X | X |
