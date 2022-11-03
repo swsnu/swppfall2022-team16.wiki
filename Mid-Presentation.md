@@ -7,12 +7,8 @@ Members :
 * Taemin Lee
 * Sungwon Shim
 * Taeyoung Yeon
-## Mission & Vision
-### Problem
+## Problem in the Market
 It is hard for people living overseas to purchase clothes from Korea, and hard for individual/small sellers in Korea to sell clothes world wide
-### Mission
-
-### Vision
 
 ## Planning
 
