@@ -191,6 +191,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 | ShopItem | `/api/shopitem/`             | Get shopitem list | Create new shopitem | X | X |
 | ShopItem | `/api/shopitem/:item_id/`         | Get specified shopitem | X | Edit specified shopitem | Delete specified shopitem |
 | ShopItem | `/api/shopitem/:item_id/shopitemdetail/` | Get details of specified shopitem | Create shopitemdetail on specified shopitem | X | X |
+| ShopItemDetail | `/api/shopitemdetail/:detail_id/`         | Get specified shopitemdetail | X | Edit specified shopitemdetail | Delete specified shopitemdetail |
 | Review | `/api/review/`             | Get review list | Create new review | X | X |
 | Review | `/api/review/:review_id/`         | Get specified review | X | Edit specified review | Delete specified review |
 | Review | `/api/review/:review_id/comment/` | Get comments of specified review | Create comment on specified review | X | X |
