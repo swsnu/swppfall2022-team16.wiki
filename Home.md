@@ -6,5 +6,6 @@ BridgeUs
 
 ## Logo:
 
-![Frame 52](https://user-images.githubusercontent.com/91404591/199654941-8bc089a6-bb10-40ba-b5b4-15d5aaed4d21.png)
+![Group 76 (1)](https://user-images.githubusercontent.com/91404591/201090183-9b7633c4-eccc-4eb3-9053-9f65b38d848d.png)
+
 
