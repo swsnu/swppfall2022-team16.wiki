@@ -10,7 +10,7 @@ Taemin Lee
 Taeyoung Yeon
 
 # Requirements and Specification Document
-Rev. 1.2 2022-11-11
+`Rev. 1.2 2022-11-11`
 
 # Document Revision History
 
