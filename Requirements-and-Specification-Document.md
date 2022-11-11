@@ -144,7 +144,8 @@ Buyer who loves K-fashion
 
 # User Interface Requirements
 ### Home Page
-![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(1).png)
+![Main Page (1)](https://user-images.githubusercontent.com/91404591/201362493-0ef342f9-18ea-4549-803a-cb707455102e.png)
+
 * Log-in Button 
   * When clicked, it will redirect to the page where we enter the email and password.
   * Users with no account will have an option to sign up.
@@ -167,3 +168,11 @@ Buyer who loves K-fashion
 * There will be an option in the product detail section where we will recommend the size that would be most suitable for the user using machine learning.
 * Scrolling down, the customer can see how reviews done by others
 
+
+***
+
+***
+
+***
+
+***
