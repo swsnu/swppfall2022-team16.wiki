@@ -10,6 +10,10 @@ Taemin Lee
 Taeyoung Yeon
 
 # Requirements and Specification Document
+Version 1.2 2022-11-11
+
+# Document Revision History
+
 
 # Project Abstract
 ‘BridgeUS’ is a marketplace for Korea-boos to easily purchase and share clothes (or any other products) worn by celebrities, and also get recommendations according to their needs and tastes through Machine Learning. 
@@ -128,6 +132,15 @@ Buyer who loves K-fashion
 3. He finds a catchy T-shirt which suits his style, and clicks the item to see details about the item.
 4. Because he is already logged in, the size option is automatically recommended (use `Shopping` feature) for him, making it easier for him to purchase the product without thinking.
 5. After buying the item and receiving it, he absolutely loves the item, and shares it to others to show off his new look.
+
+* Signup - Sprint 3
+* Login - Sprint 3
+* Logout - Sprint 3
+* Search - Sprint 4
+* Community Feed - Sprint 3
+* Shopping - Sprint 3 (except for transaction logic[Sprint4])
+
+
 
 # User Interface Requirements
 ### Home Page
