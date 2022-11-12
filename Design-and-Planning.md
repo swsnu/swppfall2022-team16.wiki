@@ -228,7 +228,7 @@ The plan for our project implementation is based on user story. As the user shou
 | Search |  show all search results | 4 | 60 | 4 | 연태영 | Accurate search results based on key words  |
 | Search |  go to Item page | 1 | 30 | 4 | 심성원 |  |
 | Community |  go to Post page | 1 | 30 | 3 | 심성원 | Done |
-| Community |  show all the reviews enrolled | 4 | 80 | 4 | 연태영 | sort by likes and number of comments |
+| Community |  show all the reviews enrolled | 4 | 80 | 3 | 연태영 | Done |
 | My |  show all post and purchase notices | 5 | 120 | 3 | 김영인 | Done |
 | My |  go to write-review page | 1 | 30 | 3 | 이태민 | Done |
 | write-review | write review and post it to community | 3 | 80 | 3 | 김영인 | Done |
