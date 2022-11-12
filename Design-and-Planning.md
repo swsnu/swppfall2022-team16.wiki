@@ -1,3 +1,5 @@
+# Design and Planning
+> Rev 1.2 2022-11-11 - Sprint3 Version
 # System Architecture as MVC
 <img src="https://user-images.githubusercontent.com/50289876/198227319-2fb8f4b3-acc1-4000-b197-6ead14e60b1c.jpg" width="600" height="800">
 
@@ -142,6 +144,8 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 * paginationHandler(index: int): Switch the page when the pagination is clicked
 
 ### Review
+* postReviewHandler() : Add the review to the database, and post the review to the community page
+* navigateToPost() : redirect to the posted review in the community page
 
 ### LoginForm
 * submitHandler(): Check the input and request login to the server. When the login succeeds, redirect to previous visited page, or MainPage if there’s no previous visited page.
@@ -154,12 +158,17 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 * navigateToOrder(): Navigate to OrderPage.
 
 ### ShippingForm
+* shippingFeeHandler() : Change the shipping fee state to $10 or $5
 
 ### PaymentForm
+* buyHandler() : Check if the user has enough credit to purchase the item, and redirect to my page if order succeeds. If user does not have enough credit, alert the user that they do not have sufficient credit
 
 ### Post
+* navigateToProductDetail() : Navigate to product detail page
+* likeHandler() : Increment the like count when user presses like button
 
 ### PostComments
+* postHandler() : Add the comment to the postComment component. Make sure page re-renders to update the comments
 
 ### TopBar
 * navigateToMain: Navigate to MainPage.
@@ -213,6 +222,7 @@ The plan for our project implementation is based on user story. As the user shou
 | Main |  go to search page | 5 | 300 | 3 | 김영인, 연태영 | image search function should be implemented(Machine Learning feature)|
 | Main |  go to the item page | 1 | 30 | 4 | 이태민 |  |
 | Main |  show recommended items | 5 | 240 | 4 | 김영인 | sort the items and show the highest ranks |
+| Main |  Filter items | 5 | 240 | 4 | 김영인 | filter items by filter attributes |
 | Sign-up |  Sign up and go to Main page | 2 | 60 | 3 | 이태민 |  |
 | Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 |  |
 | Search |  show all search results | 4 | 60 | 3 | 연태영 |  |
@@ -226,12 +236,15 @@ The plan for our project implementation is based on user story. As the user shou
 | Review |  go to the Item page | 1 | 30 | 4 | 심성원 |  |
 | Item |  Specific Item you clicked | 3 | 80 | 4 | 김영인 |  |
 | Item |  go to Order page | 1 | 30 | 4 | 이태민 |  |
+| Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 |  |
+| Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 |  |
 | Order |  confirm purchase and go to My page | 5 | 200 | 4 | 김영인, 연태영 | it should recommend size based on user information(Machine Learning Feature) |
 | Order |  deny purchase and stay | 3 | 120 | 4 | 김영인, 연태영 |  |
 
 # Testing Plan
 ## Unit Testing
 Every components and modules will be tested. In each sprint, our team will implement the test modules by following frameworks. As given in the previous assignments, our team will accept the code coverage over 90% as success.
+> In Sprint 3, we have finished implementing front end components and pages testing to 78.78% test coverage. For the backend, we have also finished unit tests with coverage of 100%
 * Test each components, pages, and individual parts
 - React: Jest & React Testing Library
 - Django: Python Unit test
