@@ -225,7 +225,7 @@ The plan for our project implementation is based on user story. As the user shou
 | Main |  Filter items | 5 | 240 | 4 | 김영인 | filter items by filter attributes |
 | Sign-up |  Sign up and go to Main page | 2 | 60 | 3 | 이태민 |  |
 | Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 |  |
-| Search |  show all search results | 4 | 60 | 3 | 연태영 |  |
+| Search |  show all search results | 4 | 60 | 3 | 연태영 | Accurate search results based on key words  |
 | Search |  go to Item page | 1 | 30 | 4 | 심성원 |  |
 | Community |  go to Post page | 1 | 30 | 4 | 심성원 |  |
 | Community |  show all the reviews enrolled | 4 | 80 | 4 | 연태영 | sort by likes and number of comments |
@@ -236,7 +236,7 @@ The plan for our project implementation is based on user story. As the user shou
 | Review |  go to the Item page | 1 | 30 | 4 | 심성원 |  |
 | Item |  Specific Item you clicked | 3 | 80 | 4 | 김영인 |  |
 | Item |  go to Order page | 1 | 30 | 4 | 이태민 |  |
-| Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 |  |
+| Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 | Machine Learning to recommend items based on previous purchases and likes |
 | Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 |  |
 | Order |  confirm purchase and go to My page | 5 | 200 | 4 | 김영인, 연태영 | it should recommend size based on user information(Machine Learning Feature) |
 | Order |  deny purchase and stay | 3 | 120 | 4 | 김영인, 연태영 |  |
