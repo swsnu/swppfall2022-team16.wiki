@@ -92,7 +92,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 ![Frontend pages relation](https://user-images.githubusercontent.com/27292323/198545613-5eab6be6-6dec-42dc-9c7b-58012887abd4.png)
 
 ## Frontend Pages Design
-![Frontend Pages](https://user-images.githubusercontent.com/27292323/198545643-b0f8ca62-c383-49c0-809f-d9efc2b3c2b4.png)
+<img width="1512" alt="Screenshot 2022-11-12 at 12 38 05 PM" src="https://user-images.githubusercontent.com/91404591/201454589-42fd1b2c-b6c5-44ac-943b-53e6f076063e.png">
 
 ## Algorithms in FrontEnd
 ### MainPage
@@ -127,7 +127,8 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 ### ReviewPage
 
 ## Frontend Components Design
-![Frontend components](https://user-images.githubusercontent.com/27292323/198545735-af709fb3-9ea1-49a0-8fe7-d94a4528ea4f.png)
+<img width="1512" alt="Screenshot 2022-11-12 at 12 38 13 PM" src="https://user-images.githubusercontent.com/91404591/201454611-36b86581-223c-4a05-852e-4237aa48302e.png">
+
 
 ### ShopItem
 * navigateToItem(item_id: int): Navigate to ItemPage with `item_id`
