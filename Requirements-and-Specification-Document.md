@@ -244,19 +244,21 @@ We will focus on the customer side of the service.
 
 # User Interface Requirements
 ### Home Page
-![Main Page (1)](https://user-images.githubusercontent.com/91404591/201362493-0ef342f9-18ea-4549-803a-cb707455102e.png)
-
-* Log-in Button 
-  * When clicked, it will redirect to the page where we enter the email and password.
-  * Users with no account will have an option to sign up.
-  * After logging in, page will redirect to the home page, with updated user info at the navbar
-* Search
-  * The search button allows users to search by keywords or by uploading a picture. The upload option will pop up when the user clicks the search bar
-  * The page will refresh with the results when the user searches either with keyword or picture
-* Explore 
-  * Goes to feed where we recommend products for the user, using previous purchase and search history of the user.
-* Home
-  * Redirects to the home page (as above)
+<img width="1510" alt="Screenshot 2022-11-12 at 11 50 06 AM" src="https://user-images.githubusercontent.com/91404591/201453230-55ab3b8a-2852-4a10-aade-089dcfb505aa.png">
+> Components
+* Topbar
+  * Log-in Button 
+    * When clicked, it will redirect to the page where we enter the email and password.
+    * Users with no account will have an option to sign up.
+    * After logging in, page will redirect to the home page, with updated user info at the navbar
+  * Search
+    * The search button allows users to search by keywords or by uploading a picture. The upload option will pop up when the user clicks the 
+search bar
+    * The page will refresh with the results when the user searches either with keyword or picture
+  * My Page
+    * Redirects to My Page
+  * Home
+    * Redirects to the home page (as above)
  
 ### Product Page
 ![](https://github.com/taeminers/demo-repo/blob/main/wiki_images/Shopping%20website%20(2).png)
