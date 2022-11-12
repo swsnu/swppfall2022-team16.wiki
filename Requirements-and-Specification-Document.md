@@ -151,6 +151,7 @@ Competitive Advantage that we can provide:
 2. As he is already logged in, he clicks the `buy it now` button, which redirects him the the `payment page`
 3. He fills in his address and chooses his shipping option. As he has enough credit in his account, he presses the `buy` button.
 4. His order has successfully been completed and he is redirected to `My Page` with his new order now listed in his orders.
+
 ### Feature : Shopping Cart
 * Who : Users
 * What : Purchase more than one product at once
@@ -169,8 +170,7 @@ Competitive Advantage that we can provide:
 3. He is redirected to the payment page, with all of the items in the cart listed.
 4. He purchases the products after filling out his address and choosing his shipping status.
 
-
-### Feature : Recommendation
+### Feature : Recommendation (Products)
 * Who : Users
 * What : Get recommendations of clothings based on previous buys and likes
 * Why : To be able to find clothes they may like faster and easier
@@ -189,6 +189,22 @@ Competitive Advantage that we can provide:
 3. John sees products recommended to him based on his previous purchases and his interactions in the community feed.
 4. John finds a product that he likes and clicks the product
 5. He is redirected to the product page, and he purchases the product
+
+### Feature : Recommendation (Size)
+* Who : Signed up Users
+* What : Get recommended size for products
+* Why : To get an idea of what size would be suitable for them
+* Precondition : Must have user's height and weight in user data. 
+* Trigger : None. Automatically shows the recommended size in the product detail page
+* Exception : 
+  * User has no height and weight data
+  * The product has no previous purchases
+* Acceptance Test : 
+  * Checks whether the size is automatically recommended when a logged in user goes to product detail page
+> Scenario for Recommendation (Size)
+1. John clicks a product he finds interesting. He is redirected to the product detail page
+2. John sees that based on other customer's purchases and their height and weight, he is recommended size is a Large
+3. With the recommendation, he purchases the product with size Large
 
 ### Overall Scenarios
 We will assume that the sellers and their items are already registered into our database.
@@ -222,6 +238,7 @@ We will focus on the customer side of the service.
 * Shopping - Sprint 3 (except for transaction logic[Sprint4])
 * Recommendation - Sprint 4
 * Shopping Cart - Sprint 4
+# Recommendation - Sprint 5
 
 
 
