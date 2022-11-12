@@ -245,7 +245,9 @@ We will focus on the customer side of the service.
 # User Interface Requirements
 ### Home Page
 <img width="1510" alt="Screenshot 2022-11-12 at 11 50 06 AM" src="https://user-images.githubusercontent.com/91404591/201453230-55ab3b8a-2852-4a10-aade-089dcfb505aa.png">
+
 > Components
+
 * Topbar
   * Log-in Button 
     * When clicked, it will redirect to the page where we enter the email and password.
