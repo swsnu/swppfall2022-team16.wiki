@@ -1,8 +1,3 @@
-<style>
-h1{color: Blue !important;}
-p{color:Green !important;}
-</style>
-
 # Service Name : "BridgeUs"
 ### Team: 
 
@@ -157,6 +152,27 @@ Competitive Advantage that we can provide:
 3. He fills in his address and chooses his shipping option. As he has enough credit in his account, he presses the `buy` button.
 4. His order has successfully been completed and he is redirected to `My Page` with his new order now listed in his orders.
 
+
+### Feature : Recommendation
+* Who : Users
+* What : Get recommendations of clothings based on previous buys and likes
+* Why : To be able to find clothes they may like faster and easier
+* Precondition : Have previous purchases, and interactions with community posts
+* Trigger : None. Recommendations are automatically done on search pages, and product pages
+* Exception : 
+  * User has no previous history of purchases
+  * User is not logged in
+* Acceptance Test : 
+  * Checks whether user with previous purchase history gets recommendations similar to the history
+  * Checks when user likes a community post, or purchase a product, the recommendations are changed
+  * Checks whether the product in the recommendations redirects to the product page when clicked
+> Scenario for Recommendation
+1. John is a user who have been actively communicating with other users in the community feed and purchased many products 
+2. When John clicks a product, a recommendation section pops up below the product details.
+3. John sees products recommended to him based on his previous purchases and his interactions in the community feed.
+4. John finds a product that he likes and clicks the product
+5. He is redirected to the product page, and he purchases the product
+
 ### Overall Scenarios
 We will assume that the sellers and their items are already registered into our database.
 We will focus on the customer side of the service.
