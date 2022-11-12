@@ -270,6 +270,7 @@ search bar
 
 ### Login Page
 <img width="1512" alt="Screenshot 2022-11-12 at 11 50 13 AM" src="https://user-images.githubusercontent.com/91404591/201453327-c25d227b-d53a-4824-a9b3-622721129191.png">
+
 > Components 
 
 * Login Form
@@ -277,6 +278,7 @@ search bar
 
 ### Signup Page
 <img width="1512" alt="Screenshot 2022-11-12 at 11 50 21 AM" src="https://user-images.githubusercontent.com/91404591/201453350-70650ec0-2596-4d88-ae3a-3ccfd32d7c47.png">
+
 > Components
 
 * Signup Form
@@ -284,6 +286,7 @@ search bar
 
 ### Search Page
 <img width="1512" alt="Screenshot 2022-11-12 at 11 50 45 AM" src="https://user-images.githubusercontent.com/91404591/201453372-95a67e5b-c794-43da-8ee2-b006bc0aa9e6.png">
+
 > Components
 
 * TopBar
@@ -294,6 +297,7 @@ search bar
 ### Product Page
 <img width="1512" alt="Screenshot 2022-11-12 at 11 50 52 AM" src="https://user-images.githubusercontent.com/91404591/201453407-e84ccaa1-6263-406a-8c98-172dd99ae0cc.png">
 <img width="1512" alt="Screenshot 2022-11-12 at 11 50 58 AM" src="https://user-images.githubusercontent.com/91404591/201453411-f2af3ff0-494e-4990-bbde-5d9ffc4fde53.png">
+
 > Components
 
 * TopBar
@@ -303,6 +307,7 @@ search bar
 ### Payment Page
 
 <img width="1512" alt="Screenshot 2022-11-12 at 11 51 04 AM" src="https://user-images.githubusercontent.com/91404591/201453824-ac9cc36e-2207-4d6a-8a8d-46e6810000f1.png">
+
 > Components
 
 * OrderForm
@@ -310,6 +315,7 @@ search bar
 * ShippingForm
 
 ### My Page
+<img width="1512" alt="Screenshot 2022-11-12 at 11 50 30 AM" src="https://user-images.githubusercontent.com/91404591/201453924-706cb18f-a2bd-43bb-a550-103c6578dced.png">
 
 
 > Components
