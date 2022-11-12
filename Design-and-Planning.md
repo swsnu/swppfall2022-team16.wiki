@@ -220,7 +220,8 @@ Features left to implement
 * Recommendations (Machine Learning)
 * Purchase (transaction logic)
 
-![sdfg](https://user-images.githubusercontent.com/81565280/198501449-e664ccb1-0a32-4635-a82a-2a95011bd824.png)
+![Group 77](https://user-images.githubusercontent.com/91404591/201463593-0c5f12bc-7261-4b71-8912-2654f05a6371.png)
+
 
 
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Comments |
