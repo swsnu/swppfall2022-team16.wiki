@@ -36,7 +36,9 @@ Competitive Advantage that we can provide:
 * Filtering option for a more defined search.
 # User Story
 ### Feature: Sign-up
-* Actors: New users who are interested in buying clothes that their favorite celebrities have worn 
+* Who: New users who are interested in buying clothes that their favorite celebrities have worn 
+* What : Wanting to sign up
+* Why : To be able to use BridgeUs service
 * Precondition: None
 * Trigger: Clicking the Sign-up button 
 * Exceptions: 
@@ -49,6 +51,9 @@ Competitive Advantage that we can provide:
   * Checks whether the user input is already in our database.
   * Checks whether the ‘confirm’ button in the sign-up page routes the user to the login page(/login). (if successful)
   * Checks whether the ‘confirm’ button in signup page alert the user with the Exception cause (if unsuccessful)
+
+> Scenario for Sign Up
+
 
 ### Feature: Login
 * Actors: Users who have already previously signed up for our service
@@ -109,11 +114,11 @@ Competitive Advantage that we can provide:
   * Checks whether the ‘buy it now’ button routes the user to payment page 
   * Checks whether the ‘buy it now’ button routes the user to home page if item is invalid
 
-### Scenarios
+### Overall Scenarios
 We will assume that the sellers and their items are already registered into our database.
 We will focus on the customer side of the service.
 
-Buyer who wants to purchase a specific item
+> Buyer who wants to purchase a specific item
 
 1. Amy, BTS fan, visits the “BridgeUs” homepage to check out a necklace “V” had worn in a TV show.
 2. Two ways for Amy to search for what she wants
@@ -125,7 +130,7 @@ Buyer who wants to purchase a specific item
 6. She signs up(or logs in if she already has an account), and purchases the product.
 7. After she receives the item, she takes a photo wearing the necklace, and shares it to the world.
 
-Buyer who loves K-fashion
+> Buyer who loves K-fashion
 
 1. Paul checks out “BridgeUs” to socialize with other people with similar interests as him, and see how K-fashion trends are changing
 2. When he logs in, he sees the list of personalized recommended items (use `Search` feature).
