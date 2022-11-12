@@ -94,6 +94,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 ## Frontend Pages Design
 ![Frontend Pages](https://user-images.githubusercontent.com/27292323/198545643-b0f8ca62-c383-49c0-809f-d9efc2b3c2b4.png)
 
+## Algorithms in FrontEnd
 ### MainPage
 
 ### SearchPage
@@ -230,12 +231,14 @@ The plan for our project implementation is based on user story. As the user shou
 # Testing Plan
 ## Unit Testing
 Every components and modules will be tested. In each sprint, our team will implement the test modules by following frameworks. As given in the previous assignments, our team will accept the code coverage over 90% as success.
-- React: Jest & Enzyme
+* Test each components, pages, and individual parts
+- React: Jest & React Testing Library
 - Django: Python Unit test
 
 ## Functional Testing
 Every APIs will be tested. As we already experienced in previous assignments, our team make tests based on mocking the function and click based on following frameworks. This will be done whenever we implement our new function. 
-- React: Jest & Enzyme
+* Test each API
+- React: Jest & React Testing Library
 - Django: Python Unit test
 
 ## Integration Testing
