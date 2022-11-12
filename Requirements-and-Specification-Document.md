@@ -327,3 +327,22 @@ search bar
 ### Community Page
 
 <img width="1512" alt="Screenshot 2022-11-12 at 11 51 11 AM" src="https://user-images.githubusercontent.com/91404591/201453876-0ce267c9-95a8-432d-8d20-10a8d682afb8.png">
+
+> Components
+
+* TopBar
+* ShopItem
+* Post
+* PostComment
+
+### Community Post
+<img width="1512" alt="Screenshot 2022-11-12 at 11 51 16 AM" src="https://user-images.githubusercontent.com/91404591/201453958-86cc68da-7cb4-40d2-b9e7-fa73f2402bbe.png">
+
+> Components
+
+* TopBar
+* Post
+* PostComment
+
+
+
