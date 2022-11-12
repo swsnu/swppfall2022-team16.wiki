@@ -89,7 +89,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 # Frontend
 ## Frontend Pages Relation
-![Frontend pages relation](https://user-images.githubusercontent.com/27292323/198545613-5eab6be6-6dec-42dc-9c7b-58012887abd4.png)
+<img width="1512" alt="Screenshot 2022-11-12 at 12 40 18 PM" src="https://user-images.githubusercontent.com/91404591/201454658-b31ac4b4-6bce-4141-9b63-617ca268aeda.png">
 
 ## Frontend Pages Design
 <img width="1512" alt="Screenshot 2022-11-12 at 12 38 05 PM" src="https://user-images.githubusercontent.com/91404591/201454589-42fd1b2c-b6c5-44ac-943b-53e6f076063e.png">
