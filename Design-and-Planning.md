@@ -215,7 +215,7 @@ The plan for our project implementation is based on user story. As the user shou
 ![sdfg](https://user-images.githubusercontent.com/81565280/198501449-e664ccb1-0a32-4635-a82a-2a95011bd824.png)
 
 
-| Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Challenge |
+| Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Comments |
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
 | Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 | Done |
 | Main |  Go to Sign in page | 1 | 30 | 3 | 심성원 | Done |
