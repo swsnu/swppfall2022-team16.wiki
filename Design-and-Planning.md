@@ -217,29 +217,29 @@ The plan for our project implementation is based on user story. As the user shou
 
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Challenge |
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
-`| Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 |  |`
-`| Main |  Go to Sign in page | 1 | 30 | 3 | 심성원 |  |`
-| Main |  go to search page | 5 | 300 | 3 | 김영인, 연태영 | image search function should be implemented(Machine Learning feature)|
-| Main |  go to the item page | 1 | 30 | 3 | 이태민 |  |
+| Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 | Done |
+| Main |  Go to Sign in page | 1 | 30 | 3 | 심성원 | Done |
+| Main |  go to search page | 5 | 300 | 4/5 | 김영인, 연태영 | image search function should be implemented(Machine Learning feature)|
+| Main |  go to the item page | 1 | 30 | 3 | 이태민 | Done |
 | Main |  show recommended items | 5 | 240 | 4 | 김영인 | sort the items and show the highest ranks |
 | Main |  Filter items | 5 | 240 | 4 | 김영인 | filter items by filter attributes |
 | Sign-up |  Sign up and go to Main page | 2 | 60 | 4 | 이태민 |  |
-| Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 |  |
+| Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 | Done |
 | Search |  show all search results | 4 | 60 | 4 | 연태영 | Accurate search results based on key words  |
 | Search |  go to Item page | 1 | 30 | 4 | 심성원 |  |
-| Community |  go to Post page | 1 | 30 | 3 | 심성원 |  |
-| Community |  show all the reviews enrolled | 4 | 80 | 3 | 연태영 | sort by likes and number of comments |
-| My |  show all post and purchase notices | 5 | 120 | 3 | 김영인 | show the current status of the item|
-| My |  go to write-review page | 1 | 30 | 3 | 이태민 |  |
-| write-review | write review and post it to community | 3 | 80 | 3 | 김영인 | get rate, image, comments for input |
-| Review |  Specific review you clicked | 4 | 90 | 3 | 김영인 | it should show all comments/likes/rates |
-| Review |  go to the Item page | 1 | 30 | 3 | 심성원 |  |
-| Item |  Specific Item you clicked | 3 | 80 | 3 | 김영인 |  |
-| Item |  go to Order page | 1 | 30 | 3 | 이태민 |  |
+| Community |  go to Post page | 1 | 30 | 3 | 심성원 | Done |
+| Community |  show all the reviews enrolled | 4 | 80 | 4 | 연태영 | sort by likes and number of comments |
+| My |  show all post and purchase notices | 5 | 120 | 3 | 김영인 | Done |
+| My |  go to write-review page | 1 | 30 | 3 | 이태민 | Done |
+| write-review | write review and post it to community | 3 | 80 | 3 | 김영인 | Done |
+| Review |  Specific review you clicked | 4 | 90 | 3 | 김영인 | Done |
+| Review |  go to the Item page | 1 | 30 | 3 | 심성원 | Done |
+| Item |  Specific Item you clicked | 3 | 80 | 3 | 김영인 | Done |
+| Item |  go to Order page | 1 | 30 | 3 | 이태민 | Done |
 | Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 | Machine Learning to recommend items based on previous purchases and likes |
 | Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 |  |
-| Order |  confirm purchase and go to My page | 5 | 30 | 3 | 김영인| |
-| Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 |  |
+| Order |  confirm purchase and go to My page | 5 | 30 | 3 | 김영인| Done |
+| Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 | Done |
 
 # Testing Plan
 ## Unit Testing
