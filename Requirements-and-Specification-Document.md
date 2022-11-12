@@ -238,7 +238,7 @@ We will focus on the customer side of the service.
 * Shopping - Sprint 3 (except for transaction logic[Sprint4])
 * Recommendation - Sprint 4
 * Shopping Cart - Sprint 4
-# Recommendation - Sprint 5
+* Recommendation - Sprint 5
 
 
 
