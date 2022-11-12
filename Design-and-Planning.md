@@ -244,7 +244,7 @@ The plan for our project implementation is based on user story. As the user shou
 # Testing Plan
 ## Unit Testing
 Every components and modules will be tested. In each sprint, our team will implement the test modules by following frameworks. As given in the previous assignments, our team will accept the code coverage over 90% as success.
-> In Sprint 3, we have finished implementing front end components and pages testing to 78.78% test coverage. For the backend, we have also finished unit tests with coverage of 100%
+> In Sprint 3, we have finished implementing front end components and pages testing to 81.81% test coverage. For the backend, we have also finished unit tests with coverage of 100%
 * Test each components, pages, and individual parts
 - React: Jest & React Testing Library
 - Django: Python Unit test
