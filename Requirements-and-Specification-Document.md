@@ -151,7 +151,24 @@ Competitive Advantage that we can provide:
 2. As he is already logged in, he clicks the `buy it now` button, which redirects him the the `payment page`
 3. He fills in his address and chooses his shipping option. As he has enough credit in his account, he presses the `buy` button.
 4. His order has successfully been completed and he is redirected to `My Page` with his new order now listed in his orders.
-
+### Feature : Shopping Cart
+* Who : Users
+* What : Purchase more than one product at once
+* Why : Faster and easier than purchasing `buy it now` for every product.
+* Precondition : Must be logged in
+* Trigger : Press `Add to cart` in the product detail page
+* Exception : 
+  * User is not logged in
+  * Item is not available
+* Acceptance Test:
+  * Checks whether pressing the `Add to cart` button updates the shopping cart status
+  * Checks whether pressing the shopping cart redirects to the payment page with all of the items in the cart
+> Scenario for Shopping Cart 
+1. John adds all the products he wishes to purchases to the shopping cart
+2. He presses the shopping cart button on the top right of the page(in the navigation bar)
+3. He is redirected to the payment page, with all of the items in the cart listed.
+4. He purchases the products after filling out his address and choosing his shipping status.
+
 
 ### Feature : Recommendation
 * Who : Users
@@ -204,6 +221,7 @@ We will focus on the customer side of the service.
 * Community Feed - Sprint 3
 * Shopping - Sprint 3 (except for transaction logic[Sprint4])
 * Recommendation - Sprint 4
+* Shopping Cart - Sprint 4
 
 
 
