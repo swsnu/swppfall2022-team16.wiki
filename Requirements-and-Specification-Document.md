@@ -36,7 +36,7 @@ Competitive Advantage that we can provide:
 * Filtering option for a more defined search.
 # User Story
 ### Feature: Sign-up
-* Who: New users who are interested in buying clothes that their favorite celebrities have worn 
+* Who : New users 
 * What : Wanting to sign up
 * Why : To be able to use BridgeUs service
 * Precondition: None
@@ -53,10 +53,16 @@ Competitive Advantage that we can provide:
   * Checks whether the ‘confirm’ button in signup page alert the user with the Exception cause (if unsuccessful)
 
 > Scenario for Sign Up
-
+1. John sees the main page of our service at `www.bridgeus.shop`
+2. Wanting to buy a product, he presses the log in button on the top right corner of the Navigation Bar
+3. As he does not have an account yet, he presses the `sign up` link
+4. He fills in necessary information such as email, password, height, and weight
+5. After filling out the information, he presses sign up, and he is successfully redirected to the main page, logged in with his new account
 
 ### Feature: Login
-* Actors: Users who have already previously signed up for our service
+* Who : Signed up users
+* What : Existing users wanting to use our service again
+* Why : To see who commented on their post in `community`, make new purchases, or just simply search for clothes
 * Precondition: The user should be registered in our database with the correct corresponding informations (username, email, password, etc).
 * Trigger: Click the login button on the main page
 * Exceptions:
@@ -67,9 +73,16 @@ Competitive Advantage that we can provide:
   * Checks whether the ‘login’ button starts account search in our database.
   * Checks whether the ‘login’ button routes the user to the home page. (if successful)
   * Checks whether the ‘login’ button alerts the user when login fails (incorrect input)
+> Scenario for Login
+1. John, who created his account last week, wishes to purchase a t-shirt he saw Suga wore in a tv show
+2. John goes to `www.bridgeus.shop`, and presses the login button on the top right of the Navigation bar
+3. He types in his username and password and presses log in
+4. He is successfully redirected to the main page if his credentials are correct. If his credentials are incorrect, he is met with an alert message
 
 ### Feature: Logout
-* Actors: Logged in users who wishes to log out from their account
+* Who : Logged in users
+* What : To log out of the service
+* Why : For security reasons
 * Precondition: The user should be registered and logged in (logged in status = true)
 * Trigger: Click the logout button
 * Exceptions:   
@@ -78,9 +91,15 @@ Competitive Advantage that we can provide:
   * Checks whether the ‘logout’ button routes the user to the original page except purchase. (if successful/ purchase -> home page)
   * Checks whether if the request is invalid (user is already logged out) the user should see “Invalid Logout request.” popup.  
   * Checks whether the ‘logout’ button routes the user to the home page. (if unsuccessful)
+> Scenario for logout
+1. After making his purchase, John wishes to log out from his account as he shares his computer with his sister.
+2. John clicks the logout button on the top right of the Nav bar
+3. He is successfully logged out
 
 ### Feature: Search 
-* Actors: Users who wants to find specific clothes
+* Who : Users using our service
+* What : Searching for specific clothes
+* Why : Wants to buy a dress worn by Karina (search to their needs)
 * Precondition: None
 * Trigger: Fill the keyword in search input area (or upload a photo) and click the search button
 * Exception: 
@@ -89,9 +108,15 @@ Competitive Advantage that we can provide:
 * Acceptance Test:
   * Checks whether the ‘search’ button routes the user to the search result page. (if successful)
   * Checks whether the ‘search’ button informs the user “The result is empty.” and show homepage recommendation items (if unsuccessful)
+> Scenario for search
+1. John, who wants to purchase the t-shirt suga wore in his instagram post, searches for `Suga` in the search bar
+2. John can either scroll to find the product, or even narrow down his search by searching for `suga t-shirt`
+3. John finds the product he wishes to purchase
 
 ### Feature: Community Feed
-* Actors: Users who want to show their outfits to the community.
+* Who : Existing users
+* What : Talk to other users, and share their pictures wearing BridgeUs products
+* Why : Social networking with people with similar interests, and also show off their new looks
 * Precondition: User must be registered and logged in. In addition, the user should have bought the item they wish to upload to the community feed.
 * Trigger: Click the community page button on main page 
 * Exception: 
@@ -101,18 +126,31 @@ Competitive Advantage that we can provide:
   * Checks whether the community button routes the user to login page if the user is not logged in
   * Checks whether the community button routes the user to home page if the user has no purchase history
   * Checks whether the community page include comments, feed, and photos
+> Scenario for Community Feed
+1. John receives the t-shirt worn by Suga and wishes to show off his new looks to others
+2. He takes a picture, and proceeds to write a review for it, which would be posted as a post in the community feed
+3. After writing the review, he clicks `post review`, and is redirected to the community feed with his new review posted.
+4. He replies to comments from other people commenting on his picture.
 
 ### Feature: Shopping
-* Actors: Users who wants to buy items without searching(purchasing from the feed)
+* Who: Existing Users
+* What : Be able to purchase products
+* Why : Shop the products users want, fast.
 * Precondition: User must be registered and logged in
 * Trigger: Click the item ‘buy it now’ button inside the item’s page
 * Exception : 
   * The item is invalid(sold out/does not exist)
   * The user is not logged in
+  * Size and quantity option is not selected
 * Acceptance Test:
   * Checks whether the ‘buy it now’ button routes the user to login page if the user is not logged in
   * Checks whether the ‘buy it now’ button routes the user to payment page 
   * Checks whether the ‘buy it now’ button routes the user to home page if item is invalid
+> Scenario for Shopping
+1. John find the product he wishes to buy and clicks the product. He is redirected to the product detail page
+2. As he is already logged in, he clicks the `buy it now` button, which redirects him the the `payment page`
+3. He fills in his address and chooses his shipping option. As he has enough credit in his account, he presses the `buy` button.
+4. His order has successfully been completed and he is redirected to `My Page` with his new order now listed in his orders.
 
 ### Overall Scenarios
 We will assume that the sellers and their items are already registered into our database.
@@ -173,11 +211,3 @@ We will focus on the customer side of the service.
 * There will be an option in the product detail section where we will recommend the size that would be most suitable for the user using machine learning.
 * Scrolling down, the customer can see how reviews done by others
 
-
-***
-
-***
-
-***
-
-***
