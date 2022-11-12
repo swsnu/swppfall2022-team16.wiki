@@ -212,6 +212,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 The plan for our project implementation is based on user story. As the user should sign up and sign in at the service at first, they will be the first modules to be implemented. Then, User can approach the main page and search as he/she wants. After looking at the items, user should be able to purchase the items and check the current status or leave a review at the community for other users.
 > Update
+
 Features left to implement
 * Search
 * Filter
