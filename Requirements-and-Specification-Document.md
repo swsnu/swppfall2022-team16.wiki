@@ -203,6 +203,7 @@ We will focus on the customer side of the service.
 * Search - Sprint 4
 * Community Feed - Sprint 3
 * Shopping - Sprint 3 (except for transaction logic[Sprint4])
+* Recommendation - Sprint 4
 
 
 
