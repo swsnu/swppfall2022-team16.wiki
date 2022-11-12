@@ -206,7 +206,7 @@ Competitive Advantage that we can provide:
 2. John sees that based on other customer's purchases and their height and weight, he is recommended size is a Large
 3. With the recommendation, he purchases the product with size Large
 
-### Overall Scenarios
+### Overall Scenarios (Start to Finish)
 We will assume that the sellers and their items are already registered into our database.
 We will focus on the customer side of the service.
 
