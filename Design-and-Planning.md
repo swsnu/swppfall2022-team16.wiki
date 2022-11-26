@@ -29,7 +29,12 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 <img width="1492" alt="Screenshot 2022-11-26 at 4 27 05 PM" src="https://user-images.githubusercontent.com/91404591/204077510-20af1aeb-16b6-4b03-9c30-8e74ee02b6e0.png">
 
 ### Main Page
-![Main Page (1)](https://user-images.githubusercontent.com/91404591/198541267-734043c2-59ed-4305-8d7e-5088b346890a.png)
+<img width="1490" alt="Screenshot 2022-11-26 at 4 28 13 PM" src="https://user-images.githubusercontent.com/91404591/204077559-e2b66970-2b9d-4107-8da3-cc3638c51bf5.png">
+<img width="1489" alt="Screenshot 2022-11-26 at 4 28 28 PM" src="https://user-images.githubusercontent.com/91404591/204077561-73e126a3-f1ab-4ef7-bc2b-b76d35c69563.png">
+<img width="1481" alt="Screenshot 2022-11-26 at 4 28 36 PM" src="https://user-images.githubusercontent.com/91404591/204077569-5eadc455-6de3-4d9e-88a8-4a7109a46198.png">
+<img width="1480" alt="Screenshot 2022-11-26 at 4 28 43 PM" src="https://user-images.githubusercontent.com/91404591/204077572-bb450f73-b455-4223-928f-6ad7e6f28408.png">
+
+
 ### Search Page
 ![Search Page (1)](https://user-images.githubusercontent.com/91404591/198541302-efa0727e-ae99-4e08-ba4e-43d6b2fc4b56.png)
 ### Product Page
