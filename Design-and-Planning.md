@@ -23,9 +23,11 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 # View (User Interface)
 ### Login Page
-![Login Page (1)](https://user-images.githubusercontent.com/91404591/198541136-311aded5-6168-40e0-9ac9-90b5df2d5221.png)
+<img width="1492" alt="Screenshot 2022-11-26 at 4 26 52 PM" src="https://user-images.githubusercontent.com/91404591/204077503-91cc8846-ae63-4b39-baf9-2fb7dbc27226.png">
+
 ### Signup Page
-![Sign up Page (1)](https://user-images.githubusercontent.com/91404591/198541183-27bb4267-f273-4b69-a6ee-185099e4e475.png)
+<img width="1492" alt="Screenshot 2022-11-26 at 4 27 05 PM" src="https://user-images.githubusercontent.com/91404591/204077510-20af1aeb-16b6-4b03-9c30-8e74ee02b6e0.png">
+
 ### Main Page
 ![Main Page (1)](https://user-images.githubusercontent.com/91404591/198541267-734043c2-59ed-4305-8d7e-5088b346890a.png)
 ### Search Page
