@@ -326,6 +326,6 @@ search bar
 
 > Update for Sprint 4
 
-Size recommendation system removed from specification.
-No other changes
+* Size recommendation system removed from specification.
+* No other changes
 
