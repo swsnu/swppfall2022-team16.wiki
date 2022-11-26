@@ -36,12 +36,16 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 
 
 ### Search Page
-![Search Page (1)](https://user-images.githubusercontent.com/91404591/198541302-efa0727e-ae99-4e08-ba4e-43d6b2fc4b56.png)
+<img width="1494" alt="Screenshot 2022-11-26 at 4 29 53 PM" src="https://user-images.githubusercontent.com/91404591/204077594-678675c1-2ff8-4840-af04-3bdea861f0fb.png">
+<img width="1488" alt="Screenshot 2022-11-26 at 4 30 03 PM" src="https://user-images.githubusercontent.com/91404591/204077595-4fc38703-111a-4b54-9609-2dfa1dd62795.png">
 ### Product Page
-![Product Page (2)](https://user-images.githubusercontent.com/91404591/198541378-37876aac-e425-4a0c-9399-f1b0019b97b9.png)
-![Product Page (3)](https://user-images.githubusercontent.com/91404591/198541398-02cc1f35-c273-428f-9e7a-81f113b19a0e.png)
+<img width="1493" alt="Screenshot 2022-11-26 at 4 30 47 PM" src="https://user-images.githubusercontent.com/91404591/204077611-8d4638d7-fbdf-48ca-af20-155ad8952633.png">
+<img width="1493" alt="Screenshot 2022-11-26 at 4 30 54 PM" src="https://user-images.githubusercontent.com/91404591/204077613-38db2459-9fe6-45f7-ad74-14b9736c536b.png">
+
 ### Payment Page
-![Payment Page](https://user-images.githubusercontent.com/91404591/198541442-466e0e93-d793-4ec6-b8e7-b1e68313d169.png)
+<img width="1481" alt="Screenshot 2022-11-26 at 4 31 24 PM" src="https://user-images.githubusercontent.com/91404591/204077637-61094393-ea0f-4ccc-ab79-613bac07ba20.png">
+<img width="1480" alt="Screenshot 2022-11-26 at 4 31 40 PM" src="https://user-images.githubusercontent.com/91404591/204077639-102a2929-6864-4f1f-b184-ee99ff95e933.png">
+
 ### My Page
 ![My Page (2)](https://user-images.githubusercontent.com/91404591/198541512-90042049-939f-4628-99ab-f116ebdd2704.png)
 ### Review Page
