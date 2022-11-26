@@ -10,7 +10,7 @@ Taemin Lee
 Taeyoung Yeon
 
 # Requirements and Specification Document
-`Rev. 1.2 2022-11-11 - Sprint3 Version`
+`Rev. 1.3 2022-11-26 - Sprint4 Version`
 
 # Document Revision History
 
@@ -183,28 +183,8 @@ Competitive Advantage that we can provide:
   * Checks whether user with previous purchase history gets recommendations similar to the history
   * Checks when user likes a community post, or purchase a product, the recommendations are changed
   * Checks whether the product in the recommendations redirects to the product page when clicked
-> Scenario for Recommendation
-1. John is a user who have been actively communicating with other users in the community feed and purchased many products 
-2. When John clicks a product, a recommendation section pops up below the product details.
-3. John sees products recommended to him based on his previous purchases and his interactions in the community feed.
-4. John finds a product that he likes and clicks the product
-5. He is redirected to the product page, and he purchases the product
 
-### Feature : Recommendation (Size)
-* Who : Signed up Users
-* What : Get recommended size for products
-* Why : To get an idea of what size would be suitable for them
-* Precondition : Must have user's height and weight in user data. 
-* Trigger : None. Automatically shows the recommended size in the product detail page
-* Exception : 
-  * User has no height and weight data
-  * The product has no previous purchases
-* Acceptance Test : 
-  * Checks whether the size is automatically recommended when a logged in user goes to product detail page
-> Scenario for Recommendation (Size)
-1. John clicks a product he finds interesting. He is redirected to the product detail page
-2. John sees that based on other customer's purchases and their height and weight, he is recommended size is a Large
-3. With the recommendation, he purchases the product with size Large
+
 
 ### Overall Scenarios (Start to Finish)
 We will assume that the sellers and their items are already registered into our database.
@@ -227,7 +207,6 @@ We will focus on the customer side of the service.
 1. Paul checks out “BridgeUs” to socialize with other people with similar interests as him, and see how K-fashion trends are changing
 2. When he logs in, he sees the list of personalized recommended items (use `Search` feature).
 3. He finds a catchy T-shirt which suits his style, and clicks the item to see details about the item.
-4. Because he is already logged in, the size option is automatically recommended (use `Shopping` feature) for him, making it easier for him to purchase the product without thinking.
 5. After buying the item and receiving it, he absolutely loves the item, and shares it to others to show off his new look.
 
 * Signup - Sprint 3
@@ -345,4 +324,7 @@ search bar
 * PostComment
 
 
+> Update for Sprint 4
+Size recommendation system removed from specification.
+No other changes
 
