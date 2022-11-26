@@ -38,6 +38,7 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 ### Search Page
 <img width="1494" alt="Screenshot 2022-11-26 at 4 29 53 PM" src="https://user-images.githubusercontent.com/91404591/204077594-678675c1-2ff8-4840-af04-3bdea861f0fb.png">
 <img width="1488" alt="Screenshot 2022-11-26 at 4 30 03 PM" src="https://user-images.githubusercontent.com/91404591/204077595-4fc38703-111a-4b54-9609-2dfa1dd62795.png">
+
 ### Product Page
 <img width="1493" alt="Screenshot 2022-11-26 at 4 30 47 PM" src="https://user-images.githubusercontent.com/91404591/204077611-8d4638d7-fbdf-48ca-af20-155ad8952633.png">
 <img width="1493" alt="Screenshot 2022-11-26 at 4 30 54 PM" src="https://user-images.githubusercontent.com/91404591/204077613-38db2459-9fe6-45f7-ad74-14b9736c536b.png">
