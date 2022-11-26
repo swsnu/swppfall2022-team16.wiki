@@ -242,7 +242,6 @@ Features left to implement
 ![Group 77](https://user-images.githubusercontent.com/91404591/201463593-0c5f12bc-7261-4b71-8912-2654f05a6371.png)
 
 
-
 | Page      | Feature                    | Difficulties(1~5) | Time(mins) | Sprints | Persons | Comments |
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
 | Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 | Done |
@@ -268,6 +267,11 @@ Features left to implement
 | Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 | Need to implement shopping cart |
 | Order |  confirm purchase and go to My page | 5 | 30 | 3 | 김영인| Done |
 | Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 | Done |
+
+
+# Branch Management
+![Branch Management (1)](https://user-images.githubusercontent.com/91404591/204077910-294ab392-041a-4108-8fba-4c9cd204b0fa.png)
+
 
 # Testing Plan
 ## Unit Testing
