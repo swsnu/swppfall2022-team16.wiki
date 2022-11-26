@@ -250,12 +250,14 @@ Features left to implement
 | Main |  go to the item page | 1 | 30 | 3 | 이태민 | Done |
 | Main |  show recommended items | 5 | 240 | 4 | 김영인 | Done |
 | Main |  Filter items | 5 | 240 | 4 | 김영인 | Done |
+| Main | Show more Button | 1 | 30 | 4 | 이태민 | Done |
 | Sign-up |  Sign up and go to Main page | 2 | 60 | 4 | 이태민 | Done |
 | Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 | Done |
 | Search |  show all search results | 4 | 60 | 4 | 연태영 | Done  |
 | Search |  go to Item page | 1 | 30 | 4 | 심성원 | Done |
 | Community |  go to Post page | 1 | 30 | 3 | 심성원 | Done |
 | Community |  show all the reviews enrolled | 4 | 80 | 3 | 연태영 | Done |
+| Community | time stamp (x days ago) | 4 | 50 | 4 | 김영인 | Done |
 | My |  show all post and purchase notices | 5 | 120 | 3 | 김영인 | Done |
 | My |  go to write-review page | 1 | 30 | 3 | 이태민 | Done |
 | write-review | write review and post it to community | 3 | 80 | 3 | 김영인 | Done |
@@ -265,8 +267,11 @@ Features left to implement
 | Item |  go to Order page | 1 | 30 | 3 | 이태민 | Done |
 | Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 | Done |
 | Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 | Need to implement shopping cart |
+| Item | Item color and size data get from backend | 3 | 60 | 5 | 심성원 | |
 | Order |  confirm purchase and go to My page | 5 | 30 | 3 | 김영인| Done |
 | Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 | Done |
+| Payment | Credit axios integration | 2 | 60 | 5 | 이태민 | |
+
 
 
 # Branch Management
