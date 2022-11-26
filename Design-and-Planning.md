@@ -214,11 +214,12 @@ The plan for our project implementation is based on user story. As the user shou
 > Update
 
 Features left to implement
-* Search
-* Filter
-* Sign up
-* Recommendations (Machine Learning)
-* Purchase (transaction logic)
+* Search (Done in sprint 4)
+* Filter (Done in sprint 4)
+* Sign up (Done in sprint 4)
+* Recommendations (Machine Learning) (Partially done in sprint 4)
+* Purchase (transaction logic) (Sprint 5)
+* Shopping Cart (Sprint 5)
 
 ![Group 77](https://user-images.githubusercontent.com/91404591/201463593-0c5f12bc-7261-4b71-8912-2654f05a6371.png)
 
@@ -228,14 +229,14 @@ Features left to implement
 | ----------|----------------------------|-------------------|------------|---------|---------|-----------|
 | Main |  Go to Sign up page | 1 | 30 | 3 | 심성원 | Done |
 | Main |  Go to Sign in page | 1 | 30 | 3 | 심성원 | Done |
-| Main |  go to search page | 5 | 300 | 4/5 | 김영인, 연태영 | image search function should be implemented(Machine Learning feature)|
+| Main |  go to search page | 5 | 300 | 4/5 | 김영인, 연태영 | Done|
 | Main |  go to the item page | 1 | 30 | 3 | 이태민 | Done |
-| Main |  show recommended items | 5 | 240 | 4 | 김영인 | sort the items and show the highest ranks |
-| Main |  Filter items | 5 | 240 | 4 | 김영인 | filter items by filter attributes |
-| Sign-up |  Sign up and go to Main page | 2 | 60 | 4 | 이태민 |  |
+| Main |  show recommended items | 5 | 240 | 4 | 김영인 | Done |
+| Main |  Filter items | 5 | 240 | 4 | 김영인 | Done |
+| Sign-up |  Sign up and go to Main page | 2 | 60 | 4 | 이태민 | Done |
 | Sign-in |  Sign in and go to Main page | 2 | 60 | 3 | 이태민 | Done |
-| Search |  show all search results | 4 | 60 | 4 | 연태영 | Accurate search results based on key words  |
-| Search |  go to Item page | 1 | 30 | 4 | 심성원 |  |
+| Search |  show all search results | 4 | 60 | 4 | 연태영 | Done  |
+| Search |  go to Item page | 1 | 30 | 4 | 심성원 | Done |
 | Community |  go to Post page | 1 | 30 | 3 | 심성원 | Done |
 | Community |  show all the reviews enrolled | 4 | 80 | 3 | 연태영 | Done |
 | My |  show all post and purchase notices | 5 | 120 | 3 | 김영인 | Done |
@@ -245,8 +246,8 @@ Features left to implement
 | Review |  go to the Item page | 1 | 30 | 3 | 심성원 | Done |
 | Item |  Specific Item you clicked | 3 | 80 | 3 | 김영인 | Done |
 | Item |  go to Order page | 1 | 30 | 3 | 이태민 | Done |
-| Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 | Machine Learning to recommend items based on previous purchases and likes |
-| Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 |  |
+| Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 | Done |
+| Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 | Need to implement shopping cart |
 | Order |  confirm purchase and go to My page | 5 | 30 | 3 | 김영인| Done |
 | Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 | Done |
 
