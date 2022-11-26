@@ -47,13 +47,18 @@ Here is the relation schema diagram based on our E-R diagram. Rectangle represen
 <img width="1480" alt="Screenshot 2022-11-26 at 4 31 40 PM" src="https://user-images.githubusercontent.com/91404591/204077639-102a2929-6864-4f1f-b184-ee99ff95e933.png">
 
 ### My Page
-![My Page (2)](https://user-images.githubusercontent.com/91404591/198541512-90042049-939f-4628-99ab-f116ebdd2704.png)
+<img width="1492" alt="Screenshot 2022-11-26 at 4 33 05 PM" src="https://user-images.githubusercontent.com/91404591/204077694-decd7d38-ff99-418e-b0d7-14a03c914a2f.png">
+<img width="1480" alt="Screenshot 2022-11-26 at 4 33 14 PM" src="https://user-images.githubusercontent.com/91404591/204077699-8d81e6e6-1f67-461e-a7f8-42a3b15e4345.png">
+
 ### Review Page
-![Review](https://user-images.githubusercontent.com/91404591/198541555-e8cf294f-af5f-4705-af80-105ddd51ee4f.png)
+<img width="1489" alt="Screenshot 2022-11-26 at 4 33 49 PM" src="https://user-images.githubusercontent.com/91404591/204077711-d735ff51-13e5-466d-b4f9-dd5a9aeb1eed.png">
+
 ### Community Page
-![Community Post](https://user-images.githubusercontent.com/91404591/198541585-ffb2bbfb-02c7-48b3-97ff-f133bd2e39dc.png)
+<img width="1491" alt="Screenshot 2022-11-26 at 4 34 07 PM" src="https://user-images.githubusercontent.com/91404591/204077721-dc14ff76-9e46-4a79-b232-bad95858b018.png">
+<img width="1492" alt="Screenshot 2022-11-26 at 4 34 15 PM" src="https://user-images.githubusercontent.com/91404591/204077733-19e65c6d-861d-4612-8d3c-6726220a71cf.png">
 ### Community Post
-![Community](https://user-images.githubusercontent.com/91404591/198541611-5dce8aa0-79fa-42f0-85da-68c980f5b994.png)
+<img width="1488" alt="Screenshot 2022-11-26 at 4 35 08 PM" src="https://user-images.githubusercontent.com/91404591/204077761-35b7b275-70a0-4c71-99dd-d907c2b4f2e2.png">
+
 
 1. Log in page('/log_in')
 - Sign in with email and password
