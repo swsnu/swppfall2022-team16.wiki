@@ -1,4 +1,4 @@
-# Welcome to the swppfall2022-team16 wiki!
+# Welcome to the swppfall2022-team16 wiki
 
 ## Service Name:
 
