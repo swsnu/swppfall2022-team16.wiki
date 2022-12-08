@@ -275,7 +275,8 @@ Features left to implement
 
 
 # Branch Management
-![Branch Management (1)](https://user-images.githubusercontent.com/91404591/204077910-294ab392-041a-4108-8fba-4c9cd204b0fa.png)
+![Branch Management (2)](https://user-images.githubusercontent.com/91404591/206392800-97dd7773-bc14-486a-9e66-b020c7312008.png)
+
 
 
 # Testing Plan
