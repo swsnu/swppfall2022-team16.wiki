@@ -232,12 +232,8 @@ The plan for our project implementation is based on user story. As the user shou
 > Update
 
 Features left to implement
-* Search (Done in sprint 4)
-* Filter (Done in sprint 4)
-* Sign up (Done in sprint 4)
-* Recommendations (Machine Learning) (Partially done in sprint 4)
-* Purchase (transaction logic) (Sprint 5)
-* Shopping Cart (Sprint 5)
+* All Done
+* Minor bug fixes
 
 ![Group 77](https://user-images.githubusercontent.com/91404591/201463593-0c5f12bc-7261-4b71-8912-2654f05a6371.png)
 
