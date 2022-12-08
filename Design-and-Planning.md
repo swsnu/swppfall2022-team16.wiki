@@ -1,5 +1,5 @@
 # Design and Planning
-`Rev 1.3 2022-11-26 - Sprint4 Version`
+`Rev 1.4 2022-12-08 - Sprint5 Version`
 # System Architecture as MVC
 <img src="https://user-images.githubusercontent.com/50289876/198227319-2fb8f4b3-acc1-4000-b197-6ead14e60b1c.jpg" width="600" height="800">
 
@@ -266,11 +266,11 @@ Features left to implement
 | Item |  Specific Item you clicked | 3 | 80 | 3 | 김영인 | Done |
 | Item |  go to Order page | 1 | 30 | 3 | 이태민 | Done |
 | Item |  Recommend similar products | 5 | 200 | 4/5 | 연태영 | Done |
-| Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 | Need to implement shopping cart |
-| Item | Item color and size data get from backend | 3 | 60 | 5 | 심성원 | |
+| Item |  Add item to Shopping Cart | 1 | 40 | 4/5 | 이태민 | Done |
+| Item | Item color and size data get from backend | 3 | 60 | 5 | 심성원 | Done |
 | Order |  confirm purchase and go to My page | 5 | 30 | 3 | 김영인| Done |
 | Order |  deny purchase and stay | 3 | 120 | 3 | 김영인, 연태영 | Done |
-| Payment | Credit axios integration | 2 | 60 | 5 | 이태민 | |
+| Payment | Credit axios integration | 2 | 60 | 5 | 이태민 | Done |
 
 
 
