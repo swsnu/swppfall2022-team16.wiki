@@ -10,7 +10,7 @@ Taemin Lee
 Taeyoung Yeon
 
 # Requirements and Specification Document
-`Rev. 1.3 2022-11-26 - Sprint4 Version`
+`Rev. 1.4 2022-12-10 - Sprint5 Version`
 
 # Document Revision History
 
@@ -324,8 +324,7 @@ search bar
 * PostComment
 
 
-> Update for Sprint 4
+> Update for Sprint 5
 
-* Size recommendation system removed from specification.
 * No other changes
 
